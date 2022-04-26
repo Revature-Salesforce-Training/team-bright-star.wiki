@@ -1,1 +1,3 @@
-Welcome to the team-bright-star wiki!
+Kory
+What I did: Learned about SDLC
+What I'm doing: 
