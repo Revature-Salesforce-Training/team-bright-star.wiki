@@ -1,6 +1,7 @@
 Kory
 What I did: Learned about SDLC
-What I'm doing: 
+What I'm doing: Setting up Standup Notes, Kanban
+Blockages: Problems inviting all members to edit Standup Notes
 
 
 Jamelia
