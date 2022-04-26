@@ -25,3 +25,8 @@ Slight issues with adding team members as github admin
 What I did: Learned about SDLC, explored trailhead, trying to resolve issues with HR
 What I'm going to do: finished reading SDLC lecture, take notes on it. Start trailblazer 
 Problems: the ADP view has changed, having trouble navigate myself in the system. 
+RuthRuss
+What I did: Learn about SDLC, Trailhead badges, and projects overlooking information.
+What I'm going to do: Finish both SDLC and Trailhead, read, working on badges.
+Blockages: Navigation problems, settings on my side on GitHub weren't working well, troubleshooting with the help of instructor.
+
