@@ -17,3 +17,9 @@ What I'm doing:
 Establish team name, github repository and wiki.
 Blockages:
 Slight issues with adding team members as github admin
+
+
+(Peter) Yunshan
+What I did: Learned about SDLC, explored trailhead, trying to resolve issues with HR
+What I'm going to do: finished reading SDLC lecture, take notes on it. Start trailblazer 
+Problems: the ADP view has changed, having trouble navigate myself in the system. 
