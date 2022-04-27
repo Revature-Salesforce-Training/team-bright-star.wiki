@@ -29,11 +29,9 @@
 
 **Louis Barrilleaux**
 
-*What I did: Learned details about SDLC, introduced to Trailhead, review information
-
-*What I am going to do: complete the SDLC lecture notes and reading, continue progress on Sales Force Badge, progress with HTML knowledge work on badge, download necessary software.
-
-*Blocker: NA
+* What I did: Learned details about SDLC, introduced to Trailhead, review information
+* What I am going to do: complete the SDLC lecture notes and reading, continue progress on Sales Force Badge, progress with HTML knowledge work on badge, download necessary software.
+* Blocker: NA
 
 **Standup 04/27/22**
 
@@ -48,9 +46,6 @@
 * Blockages: Learning new Git commands
 
 **Louis**
-
-*What I did: introduced to GitHub and git commands, created repository and branch Completed 1 Trailhead Badge, began first stages of website worked with Git hub and git commands.
-
-*What I am going to do: improve first website, get git hub and git to push files, review notes and progress with Sales Force Badge
-
-*Blocker: git and GitHub pushing files to branch
+* What I did: introduced to GitHub and git commands, created repository and branch Completed 1 Trailhead Badge, began first stages of website worked with Git hub and git commands.
+* What I am going to do: improve first website, get git hub and git to push files, review notes and progress with Sales Force Badge
+* Blocker: git and GitHub pushing files to branch
