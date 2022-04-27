@@ -38,3 +38,8 @@
 * What I did: Installed Git and learned Git commands, Created a repository in GitHub with a website
 * What I'm doing: Git and GitHub Trailhead
 * Blockages: Learning new Git commands
+
+**(Peter) Yunshan**
+* What I did: Learned about Github commands\ HTML tags, attributes, link to other pages\ started on trailhead for salesforce and git 
+* What I'm going to do: Continue learning HTML and working on trailheads. Find time to work on the SDLC notes 
+* Problems: Slightly disoriented and trying find my working pace. 
