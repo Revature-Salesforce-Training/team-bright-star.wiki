@@ -30,7 +30,7 @@
 **Louis Barrilleaux**
 
 * What I did: Learned details about SDLC, introduced to Trailhead, review information
-* What I am going to do: complete the SDLC lecture notes and reading, continue progress on Sales Force Badge, progress with HTML knowledge work on badge, download necessary software.
+* What I am going to do: complete the SDLC lecture notes and reading, continue progress on Sales Force Badge, progress with HTML knowledge, download necessary software.
 * Blocker: NA
 
 **Standup 04/27/22**
