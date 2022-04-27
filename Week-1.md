@@ -27,3 +27,9 @@
 * What I'm going to do: Finish both SDLC and Trailhead, read, working on badges.
 * Blockages: Navigation problems, settings on my side on GitHub weren't working well, troubleshooting with the help of instructor.
 
+**Standup 04/27/22**
+
+**Kory**
+* What I did: Learned about Github, HTML. Set up first web page
+* What I'm doing: Working on Trailhead badges
+* Blockages: None at the moment
