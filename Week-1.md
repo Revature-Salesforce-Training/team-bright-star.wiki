@@ -27,6 +27,11 @@
 * What I'm going to do: Finish both SDLC and Trailhead, read, working on badges.
 * Blockages: Navigation problems, settings on my side on GitHub weren't working well, troubleshooting with the help of instructor.
 
+**Louis Barrilleaux**
+*What I did: Learned details about SDLC, introduced to Trailhead, review information
+*What I am going to do: complete the SDLC lecture notes and reading, continue progress on Sales Force Badge, progress with HTML knowledge work on badge, download necessary software.
+*Blocker: NA
+
 **Standup 04/27/22**
 
 **Kory**
@@ -39,7 +44,7 @@
 * What I'm doing: Git and GitHub Trailhead
 * Blockages: Learning new Git commands
 
-**(Peter) Yunshan**
-* What I did: Learned about Github commands\ HTML tags, attributes, link to other pages\ started on trailhead for salesforce and git 
-* What I'm going to do: Continue learning HTML and working on trailheads. Find time to work on the SDLC notes 
-* Problems: Slightly disoriented and trying find my working pace. 
+**Louis**
+*What I did: introduced to GitHub and git commands, created repository and branch Completed 1 Trailhead Badge, began first stages of website worked with Git hub and git commands.
+*What I am going to do: improve first website, get git hub and git to push files, review notes and progress with Sales Force Badge
+*Blocker: git and GitHub pushing files to branch
