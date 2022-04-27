@@ -55,7 +55,7 @@
 * What I'm going to do: Continue practicing HTML, and GitHub, QC studies
 * Blockages: None
 
-**Yunshan Su***
+**(Peter)Yunshan Su**
 * What I did: Learn about Git, html and got some practice in the terminal and vs code
 * What I'm going to do: Continue learning HTML, Git. Prepare for QC, thinking about P0, get one TH badge.
 * Blockages: Not sure what about what to take notes when reading TH
