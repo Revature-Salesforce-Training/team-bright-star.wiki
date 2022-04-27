@@ -33,3 +33,8 @@
 * What I did: Learned about Github, HTML. Set up first web page
 * What I'm doing: Working on Trailhead badges
 * Blockages: None at the moment
+
+**Jamelia**
+* What I did: Installed Git and learned Git commands, Created a repository in GitHub with a website
+* What I'm doing: Git and GitHub Trailhead
+* Blockages: Learning new Git commands
