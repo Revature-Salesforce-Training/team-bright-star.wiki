@@ -1,4 +1,4 @@
-Standup 04/26/22
+**Standup 04/26/22**
 
 **Kory**
 * What I did: Learned about SDLC
