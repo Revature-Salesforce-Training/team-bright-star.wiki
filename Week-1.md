@@ -49,3 +49,8 @@
 * What I did: introduced to GitHub and git commands, created repository and branch Completed 1 Trailhead Badge, began first stages of website worked with Git hub and git commands.
 * What I am going to do: improve first website, get git hub and git to push files, review notes and progress with Sales Force Badge
 * Blocker: git and GitHub pushing files to branch
+
+**RuthRuss***
+* What I did: Built an HTML assignment, practice, GitHub trailblazer
+* What I'm going to do: Continue practicing HTML, and GitHub, QC studies
+* Blockages: None
