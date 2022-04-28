@@ -67,6 +67,6 @@
 
 **04/28/22**
 
-*Louis*
+**Louis**
 * What I did: added tags, images and lists to website. Research API's for project 0, reviewed requirements for project 0, introduced to CSS and the properties that add to the style of the website.
 * What I'm going to do: 
