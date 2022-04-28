@@ -60,3 +60,7 @@
 * What I'm going to do: Continue learning HTML, Git. Prepare for QC, thinking about P0, get one TH badge.
 * Blockages: Not sure what about what to take notes when reading TH
 
+**Noah**
+* What I did: Built an HTML page, Git and HTML training
+* What I'm doing: CSS and JS training, study APIs, work on wireframe
+* Blockages: The fetch api is not working in VSCode at the moment
