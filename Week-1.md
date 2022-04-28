@@ -65,7 +65,7 @@
 * What I'm doing: CSS and JS training, study APIs, work on wireframe
 * Blockages: The fetch api is not working in VSCode at the moment
 
-**04/28/22**
+**Standup 04/28/22**
 
 **Louis**
 * What I did: added tags, images and lists to website. Research API's for project 0, reviewed requirements for project 0, introduced to CSS and the properties that add to the style of the website.
