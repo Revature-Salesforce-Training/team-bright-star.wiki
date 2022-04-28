@@ -64,3 +64,6 @@
 * What I did: Built an HTML page, Git and HTML training
 * What I'm doing: CSS and JS training, study APIs, work on wireframe
 * Blockages: The fetch api is not working in VSCode at the moment
+
+**04/28/22**
+# Louis
