@@ -91,3 +91,8 @@
 * What I did: Worked on P0, created wireframe, added boilerplate code and researched APIs
 * What I'm doing: continuing Trailhead, adding API to website
 * Blockages: Using APIs
+
+**Noah**
+* What I did: Built an HTML page, Git and HTML training
+* What I'm doing: CSS and JS training, study APIs, work on wireframe
+* Blockages: The fetch api is not working in VSCode at the moment
