@@ -70,3 +70,11 @@
 **Louis**
 * What I did: added tags, images and lists to website. Research API's for project 0, reviewed requirements for project 0, introduced to CSS and the properties that add to the style of the website.
 * What I'm going to do: 
+
+**Ruth Russ** 
+What I did: Review trailblazer: installation tools(eg. Vx code, SFDX CLI, etc.)
+Forward trailblazer/link to the Instructor
+-Research API for Web
+
+
+
