@@ -1,4 +1,4 @@
-**Standup 04/26/22**
+# **Standup 04/26/22**
 
 **Kory**
 * What I did: Learned about SDLC
@@ -33,7 +33,7 @@
 * What I am going to do: complete the SDLC lecture notes and reading, continue progress on Sales Force Badge, progress with HTML knowledge, download necessary software.
 * Blocker: NA
 
-**Standup 04/27/22**
+# **Standup 04/27/22**
 
 **Kory**
 * What I did: Learned about Github, HTML. Set up first web page
@@ -65,7 +65,7 @@
 * What I'm doing: CSS and JS training, study APIs, work on wireframe
 * Blockages: The fetch api is not working in VSCode at the moment
 
-**Standup 04/28/22**
+# **Standup 04/28/22**
 
 **Louis**
 * What I did: added tags, images and lists to website. Research API's for project 0, reviewed requirements for project 0, introduced to CSS and the properties that add to the style of the website.
@@ -81,8 +81,7 @@
 * What I'm going to do: Continue working on P0, Salesforce badge
 * Blockages: None at the moment
 
-***
-# **Jamelia**
+**Jamelia**
 * What I did: Started P0, made a wireframe, researched APIs
 * What I'm doing: Continuing trailhead, continuing P0
 * Blockages: Using APIs and putting them on the front page of a website
