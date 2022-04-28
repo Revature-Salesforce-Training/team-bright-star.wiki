@@ -72,9 +72,14 @@
 * What I'm going to do: 
 
 **Ruth Russ** 
-What I did: Review trailblazer: installation tools(eg. Vx code, SFDX CLI, etc.)
-Forward trailblazer/link to the Instructor
--Research API for Web
+* What I did: Review trailblazer: installation tools(eg. Vx code, SFDX CLI, etc.)
+* Forward trailblazer/link to the Instructor
+* Research API for Web
+
+**Kory**
+* What I did: Started P0, finished the github trailblazer
+* What I'm going to do: Continue working on P0, Salesforce badge
+* Blockages: None at the moment
 
 
 
