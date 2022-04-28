@@ -81,5 +81,9 @@
 * What I'm going to do: Continue working on P0, Salesforce badge
 * Blockages: None at the moment
 
-
+***
+# **Jamelia**
+* What I did: Started P0, made a wireframe, researched APIs
+* What I'm doing: Continuing trailhead, continuing P0
+* Blockages: Using APIs and putting them on the front page of a website
 
