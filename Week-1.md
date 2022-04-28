@@ -70,6 +70,7 @@
 **Louis**
 * What I did: added tags, images and lists to website. Research API's for project 0, reviewed requirements for project 0, introduced to CSS and the properties that add to the style of the website.
 * What I'm going to do: progress with trailblazer, API's and how to integrate them into website.
+* Blockages: 
 
 **Ruth Russ** 
 * What I did: Review trailblazer: installation tools(eg. Vx code, SFDX CLI, etc.)
