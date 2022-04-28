@@ -82,5 +82,8 @@
 * What I'm going to do: Continue working on P0, Salesforce badge
 * Blockages: None at the moment
 
-
+**(Yunshan)Peter**
+* What I did: Finished SDLC. Continue learning html, close to finish GitHub trail, started P0
+* What I'm going to do: work on P0 and trailhead.
+* Blockages: n\a
 
