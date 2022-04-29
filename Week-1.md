@@ -25,7 +25,7 @@
 **RuthRuss**
 * What I did: Learn about SDLC, Trailhead badges, and projects overlooking information.
 * What I'm going to do: Finish both SDLC and Trailhead, read, working on badges.
-* Blockages: Navigation problems, settings on my side on GitHub weren't working well, troubleshooting with the help of instructor.
+* Blockages: Navigation problems, settings on my side on GitHub weren't working well, troubleshooting with the help of an instructor.
 
 **Louis Barrilleaux**
 
@@ -96,3 +96,9 @@
 * What I did: Built an HTML page, Git and HTML training
 * What I'm doing: CSS and JS training, study APIs, work on wireframe
 * Blockages: The fetch api is not working in VSCode at the moment
+
+*** Stand up for 4/29/2022
+**Ruth Russ**
+* What I did: Project 0(define synthesis: HTML, CSS, JS)
+* What I'm going to do: Research others(project0), CSS
+* Blockages: define the first phase- of proj0 to scale production(eg. API: Animal-Shelter(future condition)
